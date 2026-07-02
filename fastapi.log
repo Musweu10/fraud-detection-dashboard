@@ -1,0 +1,72 @@
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator DecisionTreeClassifier from version 1.6.1 when using version 1.9.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator RandomForestClassifier from version 1.6.1 when using version 1.9.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator StandardScaler from version 1.6.1 when using version 1.9.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+INFO:     Started server process [27160]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+Models loaded successfully
+INFO:     127.0.0.1:55852 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55852 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2827: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2827: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2827: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+INFO:     127.0.0.1:56058 - "POST /predict-csv HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56136 - "OPTIONS /recent-transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56137 - "OPTIONS /recent-transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56138 - "OPTIONS /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56139 - "OPTIONS /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56139 - "GET /recent-transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56138 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56139 - "GET /recent-transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56138 - "GET /metrics HTTP/1.1" 200 OK
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2827: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2827: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2827: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+INFO:     127.0.0.1:56138 - "POST /predict-csv HTTP/1.1" 200 OK
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2827: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2827: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2827: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+INFO:     127.0.0.1:56146 - "POST /predict-csv HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56149 - "GET /recent-transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56149 - "GET /recent-transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56150 - "GET /recent-transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56150 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56150 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56151 - "GET /recent-transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56151 - "GET /recent-transactions HTTP/1.1" 200 OK
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2827: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2827: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2827: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+INFO:     127.0.0.1:56152 - "POST /predict-csv HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56183 - "GET /recent-transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56184 - "GET /recent-transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56184 - "GET /recent-transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56184 - "GET /recent-transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56185 - "GET /recent-transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56189 - "OPTIONS /predict HTTP/1.1" 200 OK
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2827: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2827: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/Users/Musweu/Desktop/PROJECTS/fraud-detection-dashboard/venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2827: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+INFO:     127.0.0.1:56189 - "POST /predict HTTP/1.1" 200 OK
